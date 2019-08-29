@@ -1,8 +1,4 @@
-# User Roles 
 
-1. GX Field Agent
-2. GX User
-3. Gov Agency Representative
 
 # Organization
 
@@ -15,6 +11,20 @@
       * Active
       * InActive    
 
+# Users
+
+  * Every user has a specific role.
+
+  ## User Roles 
+
+     * GX Field Agent
+     * GX User
+     * Gov Agency Representative
+
+  ## User State Management
+  
+     * Active
+     * InActive
 
 
 
