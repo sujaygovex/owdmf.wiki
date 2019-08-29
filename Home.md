@@ -27,7 +27,9 @@
 * As a field Agent I should be able to create a New Catalog 
 * As a field Agent I should be able to search for an existing Catalog
 * As a field Agent I should be able to view & edit an existing catalog
-
+* As a field Agent I should be able to create a new Catalog Item
+* As a field Agent I should be able to View & Edit an existing Catalog Item
+* As a field Agent I should be able to Add an existing Item to the Catalog
 
 ## 4. Asses(replaceable VS non replaceable assets), market research & establish Auction Reserve
 
