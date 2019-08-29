@@ -9,6 +9,8 @@
    * Active
    * InActive    
 
+***
+
 # Users
 
   * Every user has a specific role.
@@ -29,30 +31,30 @@
 ## Exchange Sale Statuses
 
 ### Exchange Sale States
-    * Draft 
-    * Open
-    * Closed
+  * Draft 
+  * Open
+  * Closed
 
 ### Assessment States
-    * Not Started
-    * In Progress
-    * Complete
+  * Not Started
+  * In Progress
+  * Complete
 
 ### Approval States
-    * Not Started
-    * In Progress
-    * Complete
+  * Not Started
+  * In Progress
+  * Complete
 
 ### Lot Auction States
-    * Active
-    * Completed
-    * Ended
+  * Active
+  * Completed
+  * Ended
 
 ### Buy States
-    * Open
-    * Reposted
-    * Extended
-    * Closed
+  * Open
+  * Reposted
+  * Extended
+  * Closed
 
 
          
