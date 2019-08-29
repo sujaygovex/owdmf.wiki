@@ -3,7 +3,10 @@
 * [Organization](https://github.com/sujaygovex/owdmf/wiki/Organization)
 * [User](https://github.com/sujaygovex/owdmf/wiki/Users)
 * [Exchange Sale](https://github.com/sujaygovex/owdmf/wiki/Exchange-Sale)
-
+* Catalog
+* Item
+* Lot
+* Buy
 
 ***
 
