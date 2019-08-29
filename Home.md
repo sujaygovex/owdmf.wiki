@@ -34,7 +34,7 @@
 
 ## 4. Asses(replaceable VS non replaceable assets), market research & establish Auction Reserve
 
-* As a GX User I should be able to login to the Back Office Application
+* [4.1 As a GX User I should be able to login to the Back Office Application](https://github.com/sujaygovex/owdmf/issues/19)
 * As a GX User I should be able to categorize assets as replaceable or non replaceable
 * As a GX User I should be able to create one or many Lots from the catalog
 * As a GX User I should be able to create a draft Exchange Sale 
