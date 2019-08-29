@@ -1,5 +1,3 @@
-
-
 # Organization
 
   * Organization will have one valid point of contact
@@ -21,10 +19,31 @@
      * GX User
      * Gov Agency Representative
 
-  ## User State Management
+  ## User States
   
      * Active
      * InActive
+
+
+# Exchange Sale
+
+  ## Exchange Sale Statuses
+     
+     ### Exchange Sale States
+         * Draft 
+         * Open
+         * Closed
+
+     ### Assessment States
+         * Not Started
+         * In Progress
+         * Complete
+
+     ### Approval States
+         * Not Started
+         * In Progress
+         * Complete
+         
 
 
 
