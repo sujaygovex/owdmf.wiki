@@ -23,7 +23,7 @@
 
 ## 3. Inventory & Catalog assets
 
-* [3.1 As a field Agent I should be able to Login](https://github.com/sujaygovex/owdmf/issues/8)
+* [3.1 As a field Agent I should be able to Login to the mobile application](https://github.com/sujaygovex/owdmf/issues/8)
 * [3.2 As a field Agent I should be able to create a New Catalog](https://github.com/sujaygovex/owdmf/issues/1)
 * [3.3 As a field Agent I should be able to search for an existing Catalog](https://github.com/sujaygovex/owdmf/issues/3)
 * [3.4 As a field Agent I should be able to view & edit an existing catalog](https://github.com/sujaygovex/owdmf/issues/4)
@@ -34,6 +34,7 @@
 
 ## 4. Asses(replaceable VS non replaceable assets), market research & establish Auction Reserve
 
+* As a GX User I should be able to login to the Back Office Application
 * As a GX User I should be able to categorize assets as replaceable or non replaceable
 * As a GX User I should be able to create one or many Lots from the catalog
 * As a GX User I should be able to create a draft Exchange Sale 
