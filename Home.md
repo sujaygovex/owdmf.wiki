@@ -44,11 +44,18 @@
     * In Progress
     * Complete
 
-### Lot Auction Status
+### Lot Auction States
     * Active
     * Completed
     * Ended
-    
+
+### Buy States
+    * Open
+    * Reposted
+    * Extended
+    * Closed
+
+
          
 
 
