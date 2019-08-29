@@ -4,6 +4,10 @@
 * [User](https://github.com/sujaygovex/owdmf/wiki/Users)
 * [Exchange Sale](https://github.com/sujaygovex/owdmf/wiki/Exchange-Sale)
 
+# High Level Process Flow
+## [HL Process Flow](https://github.com/sujaygovex/owdmf/blob/master/UX/GOV%20EXchange%20Process%20Flow.jpg)
+
+
 # High Level Functional Requirements
 
 ## 1. Identify & Confirm Exchange Sale
