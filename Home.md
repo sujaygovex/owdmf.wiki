@@ -48,7 +48,3 @@
 ## 7. Execute Exchange Sale - Perform Auction & Procure replaceable Items
 * [7.1 As a Gov Agency Rep I should be able to view the Exchange Sale details](https://github.com/sujaygovex/owdmf/issues/15)
 
-
-[As a GX Field Agent I should be able to login from a handheld device.](https://github.com/sujaygovex/owdmf/issues/8)
-
-[Mobile Login Screen](https://github.com/sujaygovex/owdmf/wiki/Mobile-Login-Screen)
