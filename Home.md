@@ -4,8 +4,15 @@
 * [User](https://github.com/sujaygovex/owdmf/wiki/Users)
 * [Exchange Sale](https://github.com/sujaygovex/owdmf/wiki/Exchange-Sale)
 
+
+***
+
+
 # High Level Process Flow
-## [HL Process Flow](https://github.com/sujaygovex/owdmf/blob/master/UX/GOV%20EXchange%20Process%20Flow.jpg)
+* [HL Process Flow Diagram](https://github.com/sujaygovex/owdmf/blob/master/UX/GOV%20EXchange%20Process%20Flow.jpg)
+
+
+***
 
 
 # High Level Functional Requirements
@@ -15,6 +22,13 @@
 ## 2. Populate Final Integrated Master Schedule
 
 ## 3. Inventory & Catalog the replaceable VS non replaceable assets
+
+* As a field Agent I should be able to login to view the dashboard.
+* As a field Agent I should be able to create a New Catalog 
+* As a field Agent I should be able to search for an existing Catalog
+* As a field Agent I should be able to edit an existing catalog
+
+
 
 ## 4. Asses, market research & establish Auction Reserve
 
