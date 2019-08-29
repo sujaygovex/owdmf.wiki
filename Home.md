@@ -1,11 +1,19 @@
+# Core Business Objects
 
-[Organization](https://github.com/sujaygovex/owdmf/wiki/Organization)
+* [Organization](https://github.com/sujaygovex/owdmf/wiki/Organization)
+* [User](https://github.com/sujaygovex/owdmf/wiki/Users)
+* [Exchange Sale](https://github.com/sujaygovex/owdmf/wiki/Exchange-Sale)
 
-[User](https://github.com/sujaygovex/owdmf/wiki/Users)
+# High Level Functional Areas
 
-[Exchange Sale](https://github.com/sujaygovex/owdmf/wiki/Exchange-Sale)
-
-
+1. Identify & Confirm Exchange/Sale Opportunity
+2. Populate Final Integrated Master Schedule
+3. Inventory & Catalog the replaceable VS non replaceable assets
+4. Asses, market research & establish Auction Reserve
+5. Approve Auction Reserve and a part of Exchange Sale Agreement 
+6. Finalize Auction Spec and post on the suitable auction site
+7. Perform Auction 
+8. Procure replaceable items
 
 
 [As a GX Field Agent I should be able to login from a handheld device.](https://github.com/sujaygovex/owdmf/issues/8)
