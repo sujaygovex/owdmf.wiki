@@ -26,9 +26,10 @@
 
 
 # Exchange Sale
-
+  Ex Sale
   ## Exchange Sale Statuses
-     
+  Ex Sale
+### test     
      ### Exchange Sale States
          * Draft 
          * Open
