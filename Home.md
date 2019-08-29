@@ -43,6 +43,7 @@
 * 4.2 As a GX User I should be able to categorize assets as replaceable or non replaceable
 * 4.3 As a GX User I should be able to create one or many Lots from the catalog
 * [4.4 As a GX User I should be able to create a draft Exchange Sale](https://github.com/sujaygovex/owdmf/issues/2)
+* [4.5 As a GX User I should be able to view the list of Exchange Sales](https://github.com/sujaygovex/owdmf/issues/20)
 
 ***
 
