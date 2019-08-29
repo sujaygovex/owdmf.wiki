@@ -30,7 +30,7 @@
 * [3.5 As a field Agent I should be able to create a new Catalog Item](https://github.com/sujaygovex/owdmf/issues/16)
 * [3.6 As a field Agent I should be able to Edit an existing Catalog Item](https://github.com/sujaygovex/owdmf/issues/16)
 * [3.7 As a field Agent I should be able to View an existing Catalog Item](https://github.com/sujaygovex/owdmf/issues/17)
-* As a field Agent I should be able to Add an existing Item to the Catalog
+* [3.8 As a field Agent I should be able to Add an existing Item to the Catalog](https://github.com/sujaygovex/owdmf/issues/18)
 
 ## 4. Asses(replaceable VS non replaceable assets), market research & establish Auction Reserve
 
