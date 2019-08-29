@@ -29,7 +29,6 @@
 * As a field Agent I should be able to view & edit an existing catalog
 
 
-
 ## 4. Asses(replaceable VS non replaceable assets), market research & establish Auction Reserve
 
 * As a GX User I should be able to categorize assets as replaceable or non replaceable
@@ -37,7 +36,7 @@
 * As a GX User I should be able to create a draft Exchange Sale 
 * As a GX User I should be able to define the auction details for the Exchange Sale - Lot
 * As a GX User I should be able to define the procurement details for the Exchange Sale - Buy
-
+* As a GX User I should be able to indicate when the draft exchange Sale is ready to be submitted for Approval.
 
 ## 5. Approve Auction Reserve and a part of Exchange Sale Agreement 
 
