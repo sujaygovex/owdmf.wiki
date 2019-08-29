@@ -26,24 +26,29 @@
 
 
 # Exchange Sale
-  Ex Sale
-  ## Exchange Sale Statuses
-  Ex Sale
-### test     
-     ### Exchange Sale States
-         * Draft 
-         * Open
-         * Closed
 
-     ### Assessment States
-         * Not Started
-         * In Progress
-         * Complete
+## Exchange Sale Statuses
 
-     ### Approval States
-         * Not Started
-         * In Progress
-         * Complete
+### Exchange Sale States
+    * Draft 
+    * Open
+    * Closed
+
+### Assessment States
+    * Not Started
+    * In Progress
+    * Complete
+
+### Approval States
+    * Not Started
+    * In Progress
+    * Complete
+
+### Lot Auction Status
+    * Active
+    * Completed
+    * Ended
+    
          
 
 
