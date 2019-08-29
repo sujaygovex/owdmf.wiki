@@ -21,7 +21,7 @@
 
 ## 2. Populate Final Integrated Master Schedule
 
-## 3. Inventory & Catalog the replaceable VS non replaceable assets
+## 3. Inventory & Catalog assets
 
 * As a field Agent I should be able to login to view the dashboard.
 * As a field Agent I should be able to create a New Catalog 
@@ -30,7 +30,14 @@
 
 
 
-## 4. Asses, market research & establish Auction Reserve
+## 4. Asses(replaceable VS non replaceable assets), market research & establish Auction Reserve
+
+* As a GX User I should be able to categorize assets as replaceable or non replaceable
+* As a GX User I should be able to create one or many Lots from the catalog
+* As a GX User I should be able to create a draft Exchange Sale 
+* As a GX User I should be able to define the auction details for the Exchange Sale - Lot
+* As a GX User I should be able to define the procurement details for the Exchange Sale - Buy
+
 
 ## 5. Approve Auction Reserve and a part of Exchange Sale Agreement 
 
