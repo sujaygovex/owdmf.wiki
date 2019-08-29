@@ -4,26 +4,25 @@
   * Every org should have a unique Id assigned to it (DUNS, LOB, EIN)
   * Every org should have at least one valid Gov Agency Rep
    
-   ## Organization State Management
+## Organization State Management
       
-      * Active
-      * InActive    
+   * Active
+   * InActive    
 
 # Users
 
   * Every user has a specific role.
 
-  ## User Roles 
+## User Roles 
 
-     * GX Field Agent
-     * GX User
-     * Gov Agency Representative
+   * GX Field Agent
+   * GX User
+   * Gov Agency Representative
 
-  ## User States
+## User States
   
-     * Active
-     * InActive
-
+   * Active
+   * InActive
 
 # Exchange Sale
 
