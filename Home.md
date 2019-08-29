@@ -26,7 +26,7 @@
 * As a field Agent I should be able to login to view the dashboard.
 * As a field Agent I should be able to create a New Catalog 
 * As a field Agent I should be able to search for an existing Catalog
-* As a field Agent I should be able to edit an existing catalog
+* As a field Agent I should be able to view & edit an existing catalog
 
 
 
